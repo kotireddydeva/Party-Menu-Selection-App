@@ -1,0 +1,52 @@
+.filters-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(17,24,39,0.04);
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  background: transparent;
+  border: 1px solid #e6eefb;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.tab-btn.active {
+  background: #eef6ff;
+  border-color: #cfe3ff;
+  color: #0b61d7;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-input {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ee;
+}
+
+.veg-toggle {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+  color: #374151;
+}

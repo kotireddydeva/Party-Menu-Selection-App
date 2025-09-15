@@ -1,0 +1,53 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 80;
+  padding: 20px;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 640px;
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(2,6,23,0.2);
+}
+
+.modal-close {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  font-size: 20px;
+  background: transparent;
+  border: none;
+}
+
+.modal-header h2 {
+  margin: 0;
+}
+
+.modal-sub {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.modal-desc {
+  color: #374151;
+}
+
+.ingredient-list {
+  margin: 8px 0 16px 0;
+  padding-left: 18px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

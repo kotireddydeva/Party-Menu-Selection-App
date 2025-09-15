@@ -1,0 +1,61 @@
+.dish-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(17,24,39,0.04);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.dish-image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.dish-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.dish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-desc {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0;
+  flex: 1;
+}
+
+.tag {
+  padding: 6px 8px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tag.veg {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.tag.non-veg {
+  background: #fff7ed;
+  color: #b91c1c;
+}
+
+.dish-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
